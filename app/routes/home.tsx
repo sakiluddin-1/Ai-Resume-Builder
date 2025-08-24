@@ -9,7 +9,7 @@ import { usePuterStore } from "~/lib/puter";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Resumind" },
+    { title: "Resume Analyzer" },
     { name: "description", content: "Get smart feedback for your dream job!" },
   ];
 }

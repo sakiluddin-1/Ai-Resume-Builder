@@ -2,11 +2,11 @@ export const resumes: Resume[] = [
   {
     id: "1",
     companyName: "Google",
-    jobTitle: "Frontend Developer",
+    jobTitle: "Development Manager",
     imagePath: "/images/resume_01.png",
     resumePath: "/resumes/resume-1.pdf",
     feedback: {
-      overallScore: 85,
+      overallScore: 69,
       ATS: {
         score: 90,
         tips: [],
@@ -31,8 +31,8 @@ export const resumes: Resume[] = [
   },
   {
     id: "2",
-    companyName: "Microsoft",
-    jobTitle: "Cloud Engineer",
+    companyName: "Burton Agency",
+    jobTitle: "Lead Copywriter",
     imagePath: "/images/resume_02.png",
     resumePath: "/resumes/resume-2.pdf",
     feedback: {
@@ -62,11 +62,11 @@ export const resumes: Resume[] = [
   {
     id: "3",
     companyName: "Apple",
-    jobTitle: "iOS Developer",
+    jobTitle: "Senior UX Designer",
     imagePath: "/images/resume_03.png",
     resumePath: "/resumes/resume-3.pdf",
     feedback: {
-      overallScore: 75,
+      overallScore: 66,
       ATS: {
         score: 90,
         tips: [],
@@ -91,9 +91,9 @@ export const resumes: Resume[] = [
   },
   {
     id: "4",
-    companyName: "Google",
-    jobTitle: "Frontend Developer",
-    imagePath: "/images/resume_01.png",
+    companyName: "Northan Gurumman",
+    jobTitle: "Manufacturing Engineer",
+    imagePath: "/images/resume_04.png",
     resumePath: "/resumes/resume-1.pdf",
     feedback: {
       overallScore: 85,
@@ -121,12 +121,12 @@ export const resumes: Resume[] = [
   },
   {
     id: "5",
-    companyName: "Microsoft",
-    jobTitle: "Cloud Engineer",
-    imagePath: "/images/resume_02.png",
+    companyName: "Tesla",
+    jobTitle: "Project Manager",
+    imagePath: "/images/resume_05.png",
     resumePath: "/resumes/resume-2.pdf",
     feedback: {
-      overallScore: 55,
+      overallScore: 71,
       ATS: {
         score: 90,
         tips: [],
@@ -151,9 +151,9 @@ export const resumes: Resume[] = [
   },
   {
     id: "6",
-    companyName: "Apple",
-    jobTitle: "iOS Developer",
-    imagePath: "/images/resume_03.png",
+    companyName: "Hogwards",
+    jobTitle: "Manager",
+    imagePath: "/images/resume_06.png",
     resumePath: "/resumes/resume-3.pdf",
     feedback: {
       overallScore: 75,
@@ -227,14 +227,12 @@ export const AIResponseFormat = `
 
 export const prepareInstructions = ({
   jobTitle,
-  jobDescription,
-  AIResponseFormat,
+  jobDescription
 }: {
   jobTitle: string;
   jobDescription: string;
-  AIResponseFormat: string;
 }) =>
-  `You are an expert in ATS (Applicant Tracking System) and resume analysis.
+  `You are an expert in ATS and resume analysis.
   Please analyze and rate this resume and suggest how to improve it.
   The rating can be low if the resume is bad.
   Be thorough and detailed. Don't be afraid to point out any mistakes or areas for improvement.
